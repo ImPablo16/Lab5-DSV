@@ -1,0 +1,100 @@
+/* Creado por [Pablo Sánchez] - [30-09-2025] */
+/* 2. Selector de Etiqueta y Comentarios: */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #d2edff;
+    }
+
+/* 3. Selector de ID: */
+#encabezado-principal {
+    text-align: center;
+    color: rgb(255, 39, 39); 
+    text-shadow: #858585 2px 2px 4px;
+    font-size: 40px;
+  }
+  
+/*  Parte 2: El Modelo de Caja (Box Model)  */    
+/* 1. Clases y Propiedades de Caja: */
+.tarjeta-destino {
+    border: 1px solid #ccc;
+    padding: 16px; 
+    margin: 20px; 
+    width:  80%;
+    position: relative;
+    border: 3px solid #ff0000;
+    padding-bottom: 30px;
+  }
+
+/*   Parte 3: Tipografía y Selectores Avanzados */
+/* 1. Estilizando Texto Específico:*/
+.destacado {
+    font-weight: bold;
+    background-color: yellow; 
+  }
+
+/*   2. Pseudo-clases para interactividad: */
+.menu-navegacion a{
+    text-decoration: none;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    padding: 10px;
+  }
+.menu-navegacion a:hover {
+    color: rgb(0, 61, 228); 
+}
+
+/* Parte 4: Posicionamiento y Layout */
+/* 1. Float para Envolver Texto: */
+.tarjeta-destino img {
+    float: left; 
+    margin-right: 15px; 
+    width: 200px;
+  }
+
+/* 2. Posicionamiento Relativo y Absoluto (¡Un clásico!):*/
+.etiqueta-nuevo{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: rgb(0, 4, 255);
+    color: white;
+    padding: 5px 10px;
+}
+
+/* 3. Posicionamiento Fijo: */
+.menu-navegacion {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #ff0000;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+  }
+
+/*   Parte 5: Introducción al Diseño Adaptable (Responsive) */
+/* 1. Imágenes Flexibles: */
+img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  h2 {
+    color: #000000;
+    font-size: 32px;
+  }
+  /* 2. Tu Primera Media Query: */
+/* Estilos para pantallas pequeñas (móviles) */
+@media (max-width: 600px) {
+ /* Aquí van tus reglas */
+ h1{
+    font-size: 24px;
+ }
+    .tarjeta-destino {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+    }
+}
